@@ -4,6 +4,7 @@
 /config/dev_overrides.txt
 /config/dev_preferences.json
 /config/dev_preferences.json.updatebac
+/config
 
 #Ignore everything in datafolder and subdirectories
 /data/**/*
@@ -263,3 +264,4 @@ define_sanity_output.txt
 tgstation.json
 rust_g64.dll
 /config
+/_maps/custom
