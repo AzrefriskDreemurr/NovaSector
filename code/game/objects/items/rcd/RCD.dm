@@ -552,6 +552,11 @@
 	construction_upgrades = RCD_ALL_UPGRADES & ~RCD_UPGRADE_SILO_LINK
 	delay_mod = 0.1
 
+//AZRE: Ranged Admin RCD - Unbalanced Branch: This is not required for the server.
+/obj/item/construction/rcd/combat/admin/ranged
+	name = "ranged admin RCD"
+	ranged = TRUE
+
 // Ranged RCD
 /obj/item/construction/rcd/arcd
 	name = "advanced rapid construction device (ARCD)"
